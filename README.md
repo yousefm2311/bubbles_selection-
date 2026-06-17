@@ -1,16 +1,42 @@
-# bubbles_selection
+# Bubbles Selection
 
-A new Flutter project.
+A Flutter UI experiment focused on bubble-style selection interactions and lightweight visual component practice.
+
+## Status
+
+Public UI experiment.
+
+## Features
+
+- Bubble selection interaction concept
+- Flutter UI component practice
+- Simple mobile layout foundation
+- Useful as a focused animation/interaction reference
+
+## Tech Stack
+
+- Flutter
+- Dart
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/yousefm2311/bubbles_selection-.git
+cd bubbles_selection-
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Add interaction screenshots or GIFs before sharing this repository.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```md
+![Bubbles selection](docs/screenshots/bubbles.png)
+```
+
+## Author
+
+Yousef Mohamed
+
+- GitHub: https://github.com/yousefm2311
